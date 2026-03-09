@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>All Words</title>
+</head>
+
+<body>
+
+<h1>All Words</h1>
+
+<ul>
+<% words.forEach(function(item){ %>
+
+<li>
+<strong><%= item.word %></strong> - <%= item.part %><br>
+<%= item.definition %>
+</li>
+
+<% }) %>
+</ul>
+
+</body>
+</html>
